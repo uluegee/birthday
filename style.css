@@ -1,0 +1,249 @@
+:root {
+  --bg1: #e4f0ff;
+  --bg2: #cce0ff;
+  --bg3: #b1d1ff;
+  --accent: #5daaff;
+  --text: #1a1a2e;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* === Allgemein === */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: linear-gradient(180deg, var(--bg1), var(--bg2), var(--bg3));
+  color: var(--text);
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+.hidden { display: none; }
+.center { display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+.fade-in { animation: fadeIn 1s ease; }
+.fade-out { animation: fadeOut 0.6s forwards; }
+
+/* === Karten === */
+.card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 700px;
+  animation: fadeIn 1s ease;
+}
+
+/* === Header / Hero === */
+.hero {
+  background: linear-gradient(90deg, var(--bg2), var(--bg3));
+  color: white;
+  padding: 40px 20px;
+  border-radius: 0 0 40px 40px;
+  box-shadow: var(--shadow);
+}
+.clouds {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  margin-top: 10px;
+}
+
+/* === Buttons & Inputs === */
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover { transform: scale(1.05); }
+
+input[type="date"] {
+  padding: 10px;
+  border: 2px solid #c8dcff;
+  border-radius: 10px;
+}
+
+/* === Kuchen === */
+.cake { font-size: 100px; position: relative; }
+#flame {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: flicker 1s infinite alternate;
+}
+@keyframes flicker {
+  from { opacity: 1; transform: translateX(-50%) scale(1); }
+  to { opacity: 0.6; transform: translateX(-50%) scale(1.2); }
+}
+#smoke {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 120px;
+  pointer-events: none;
+}
+
+/* === Love Story === */
+.story { display: grid; gap: 15px; }
+.story-box {
+  background: #f0f6ff;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: var(--shadow);
+  font-size: 1rem;
+}
+
+/* === Timer === */
+#timeBoxes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+#timeBoxes div {
+  background: #f2f8ff;
+  padding: 15px 25px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+#timeBoxes span {
+  font-size: 2rem;
+  font-weight: bold;
+  display: block;
+}
+
+/* === Warum ich dich liebe === */
+.reasons { display: grid; gap: 15px; }
+.reason-box {
+  background: #eaf4ff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+/* === Galerie === */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px;
+}
+
+.gallery img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Querformat */
+.gallery img.landscape {
+  width: 250px;
+  height: 170px;
+}
+
+/* Hochformat */
+.gallery img.portrait {
+  width: 160px;
+  height: 250px;
+}
+
+/* Standardgröße, wenn kein Format angegeben ist */
+.gallery img:not(.landscape):not(.portrait) {
+  width: 180px;
+  height: 200px;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsiv auf Handy */
+@media (max-width: 600px) {
+  .gallery {
+    gap: 8px;
+  }
+  .gallery img {
+    width: 45%;
+    height: auto;
+  }
+}
+
+/* === Brief-Umschlag === */
+.envelope {
+  position: relative;
+  width: 200px;
+  height: 130px;
+  margin: 20px auto;
+  background: #b3d5ff;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.envelope:hover { transform: scale(1.05); }
+.envelope .flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 65px solid #99c6ff;
+  border-radius: 10px 10px 0 0;
+}
+.envelope .letter {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 65px;
+  background: white;
+  border-radius: 0 0 10px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* === Dialog === */
+dialog {
+  border: none;
+  border-radius: 20px;
+  padding: 25px;
+  max-width: 500px;
+  box-shadow: var(--shadow);
+}
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* === Animationen === */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+.slide-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+.slide-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

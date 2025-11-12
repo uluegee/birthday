@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Von Ege mit Liebe 💙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- LOGIN -->
+  <section id="lockScreen" class="center fade-in">
+    <div class="card login-card">
+      <h1>💝 Überraschung für dich</h1>
+      <p>Gib dein Geburtsdatum ein, um dein Geschenk zu öffnen:</p>
+      <input type="date" id="birthInput">
+      <button id="unlockBtn">Geschenk öffnen</button>
+      <p id="errorMsg"></p>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <section id="mainContent" class="hidden fade-in">
+    <header class="hero">
+      <h1>💖 Alles Gute zum Geburtstag, mein Schatz 💖</h1>
+      <p>Von Ege mit Liebe – Für dich, meine Einzige 💙</p>
+      <div class="clouds">☁️ ☁️ 💙 ☁️ ☁️</div>
+    </header>
+
+    <!-- CAKE -->
+    <div class="card slide-in">
+      <h2>Mach einen Wunsch! ✨</h2>
+      <div class="cake">
+        🎂<span id="flame">🕯️</span>
+        <canvas id="smoke"></canvas>
+      </div>
+      <p>Wenn du bereit bist, puste die Kerze aus 💨</p>
+      <button id="blowBtn">Kerze auspusten</button>
+    </div>
+
+    <!-- OUR LOVE STORY -->
+    <div class="card slide-in">
+      <h2>💞 Unsere Love Story</h2>
+      <div class="story">
+        <div class="story-box">💌 <b>Erster Chat:</b> Die ersten Nachrichten, die nie aufgehört haben.</div>
+        <div class="story-box">💫 <b>Erstes Treffen:</b> Der Moment, in dem alles echt wurde.</div>
+        <div class="story-box">💋 <b>Erster Kuss:</b> Und ab da war die Welt still.</div>
+        <div class="story-box">💍 <b>Dein „Ja“:</b> Ab da gehörten wir zusammen – für immer.</div>
+      </div>
+    </div>
+
+    <!-- TIMER -->
+    <div class="card slide-in">
+      <h2>⏳ Zeit seit du „Ja“ gesagt hast</h2>
+      <div id="timeBoxes">
+        <div><span id="days">0</span><p>Tage</p></div>
+        <div><span id="hours">0</span><p>Stunden</p></div>
+        <div><span id="minutes">0</span><p>Minuten</p></div>
+        <div><span id="seconds">0</span><p>Sekunden</p></div>
+      </div>
+    </div>
+
+    <!-- REASONS WHY I LOVE YOU -->
+    <div class="card slide-in">
+      <h2>💌 Warum ich dich liebe</h2>
+      <div class="reasons">
+        <div class="reason-box">💙 Dein Lachen macht alles heller.</div>
+        <div class="reason-box">🌙 Mit dir fühlt sich jeder Moment richtig an.</div>
+        <div class="reason-box">🏡 Du bist mein Zuhause, egal wo ich bin.</div>
+        <div class="reason-box">💫 Du bringst Ruhe in mein Chaos.</div>
+        <div class="reason-box">💞 Ich liebe dich – einfach, weil du du bist.</div>
+      </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="card slide-in">
+      <h2>📸 Unsere schönsten Erinnerungen</h2>
+     <div class="gallery">
+  <img src="Image.jpg" class="portrait" alt="">
+  <img src="Image2.jpg" class="portrait" alt="">
+  <img src="Image3.jpg" class="portrait" alt="">
+  <img src="Image1.jpg" class="landscape" alt="">
+</div>
+
+
+    <!-- LOVE LETTER -->
+    <div class="card slide-in">
+      <h2>💌 Mein Liebesbrief an dich</h2>
+      <div id="envelope" class="envelope">
+        <div class="flap"></div>
+        <div class="letter">Klicke, um den Brief zu öffnen 💙</div>
+      </div>
+    </div>
+
+    <!-- MODAL -->
+    <dialog id="letterModal">
+      <article>
+        <header><h3>Für dich, mein Herz 💙</h3></header>
+        <p id="letterText">
+          Mein Schatz,  
+          seit du in meinem Leben bist, hat sich alles verändert.  
+          Du bist mein Licht, mein Zuhause, mein Glück.  
+          Dein Lächeln wärmt mein Herz – jeden Tag, jede Sekunde.  
+          <br><br>
+          Ich verspreche, immer für dich da zu sein, dich zu lieben, zu beschützen und zum Lachen zu bringen.  
+          <br><br>
+          Für immer dein,  
+          <b>Ege 💙</b>
+        </p>
+        <footer><button id="closeLetter">Schliessen</button></footer>
+      </article>
+    </dialog>
+
+    <footer class="slide-in">
+      <p>Von 💙 Ege – Für dich, geboren am 14. November 2008</p>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
